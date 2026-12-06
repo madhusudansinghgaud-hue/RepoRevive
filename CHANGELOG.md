@@ -3,6 +3,7 @@
 ## [1.0.4] - 2026-12-05
 
 ### Fixed
+- **CI failed on a clean checkout**: the v1 API tests only passed when a developer's `backend/data/reporevive.db` already existed, so a fresh GitHub Actions checkout failed with `no such table: users`. Added `backend/tests/conftest.py`, which points `DATA_DIR` at a throwaway directory before importing the app, registers the models, and creates both the SQLAlchemy and legacy sqlite schemas. Removed the per-module `DATA_DIR` override from `test_api.py`. The suite now passes with no `.env` and no pre-existing `data/` directory.
 - **Python repositories without tests were permanently locked**: Python 3.12+ makes `unittest` exit with code 5 and print `NO TESTS RAN` when discovery finds nothing. The sandbox treated that as a failing baseline, so `verified_no_tests` and the human sign-off path were unreachable. It is now classified as `passed_no_tests`.
 - **Docker daemon outages misreported as repository failures**: when the Docker CLI cannot reach the daemon, the sandbox now reports `unavailable` → `verification_unavailable` instead of `baseline_failed`. Export stays locked either way, but the reason is accurate.
 - **Gemini truncated responses**: the provider now joins all response parts instead of using only `parts[0]`, rejects `finishReason=MAX_TOKENS`, and raises a readable error when a request is blocked or returns no text. A truncated replacement can no longer be saved as a proposal.

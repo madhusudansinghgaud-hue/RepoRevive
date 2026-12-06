@@ -1,5 +1,3 @@
-import os,tempfile
-os.environ['DATA_DIR']=tempfile.mkdtemp()
 from fastapi.testclient import TestClient
 from main import app
 from storage import owner,save
