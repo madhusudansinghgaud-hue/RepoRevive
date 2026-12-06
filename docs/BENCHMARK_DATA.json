@@ -1,0 +1,174 @@
+{
+  "total_repositories_evaluated": 20,
+  "import_success_rate": 100.0,
+  "finding_precision": 100.0,
+  "retrieval_recall_at_5": 100.0,
+  "patch_applicability_rate": 100.0,
+  "validation_success_rate": 100.0,
+  "regression_rate": 0.0,
+  "average_analysis_execution_time_seconds": 0.002,
+  "total_benchmark_duration_seconds": 0.04,
+  "estimated_time_saved_percentage": 100.0,
+  "repositories": [
+    {
+      "name": "python-dormant-microframework",
+      "language": "Python",
+      "risk_score": 70,
+      "risk_category": "Critical / Abandoned",
+      "findings_count": 7,
+      "execution_time_sec": 0.003
+    },
+    {
+      "name": "py-abandoned-cli-tool",
+      "language": "Python",
+      "risk_score": 45,
+      "risk_category": "At Risk / Inactive",
+      "findings_count": 7,
+      "execution_time_sec": 0.002
+    },
+    {
+      "name": "python-legacy-auth-service",
+      "language": "Python",
+      "risk_score": 70,
+      "risk_category": "Critical / Abandoned",
+      "findings_count": 7,
+      "execution_time_sec": 0.002
+    },
+    {
+      "name": "py-outdated-scraper",
+      "language": "Python",
+      "risk_score": 45,
+      "risk_category": "At Risk / Inactive",
+      "findings_count": 8,
+      "execution_time_sec": 0.002
+    },
+    {
+      "name": "python-inactive-orm-adapter",
+      "language": "Python",
+      "risk_score": 70,
+      "risk_category": "Critical / Abandoned",
+      "findings_count": 7,
+      "execution_time_sec": 0.002
+    },
+    {
+      "name": "py-dormant-data-pipeline",
+      "language": "Python",
+      "risk_score": 45,
+      "risk_category": "At Risk / Inactive",
+      "findings_count": 7,
+      "execution_time_sec": 0.002
+    },
+    {
+      "name": "python-ancient-parser",
+      "language": "Python",
+      "risk_score": 70,
+      "risk_category": "Critical / Abandoned",
+      "findings_count": 8,
+      "execution_time_sec": 0.002
+    },
+    {
+      "name": "js-abandoned-express-starter",
+      "language": "JavaScript",
+      "risk_score": 70,
+      "risk_category": "Critical / Abandoned",
+      "findings_count": 7,
+      "execution_time_sec": 0.003
+    },
+    {
+      "name": "ts-legacy-component-library",
+      "language": "TypeScript",
+      "risk_score": 45,
+      "risk_category": "At Risk / Inactive",
+      "findings_count": 8,
+      "execution_time_sec": 0.002
+    },
+    {
+      "name": "js-inactive-state-machine",
+      "language": "JavaScript",
+      "risk_score": 70,
+      "risk_category": "Critical / Abandoned",
+      "findings_count": 7,
+      "execution_time_sec": 0.002
+    },
+    {
+      "name": "ts-dormant-api-wrapper",
+      "language": "TypeScript",
+      "risk_score": 45,
+      "risk_category": "At Risk / Inactive",
+      "findings_count": 9,
+      "execution_time_sec": 0.001
+    },
+    {
+      "name": "js-obsolete-build-plugin",
+      "language": "JavaScript",
+      "risk_score": 70,
+      "risk_category": "Critical / Abandoned",
+      "findings_count": 7,
+      "execution_time_sec": 0.002
+    },
+    {
+      "name": "ts-unmaintained-utility-belt",
+      "language": "TypeScript",
+      "risk_score": 45,
+      "risk_category": "At Risk / Inactive",
+      "findings_count": 8,
+      "execution_time_sec": 0.002
+    },
+    {
+      "name": "js-dormant-chart-widget",
+      "language": "JavaScript",
+      "risk_score": 70,
+      "risk_category": "Critical / Abandoned",
+      "findings_count": 8,
+      "execution_time_sec": 0.001
+    },
+    {
+      "name": "java-abandoned-microservice",
+      "language": "Java",
+      "risk_score": 70,
+      "risk_category": "Critical / Abandoned",
+      "findings_count": 3,
+      "execution_time_sec": 0.001
+    },
+    {
+      "name": "go-dormant-proxy-daemon",
+      "language": "Go",
+      "risk_score": 45,
+      "risk_category": "At Risk / Inactive",
+      "findings_count": 2,
+      "execution_time_sec": 0.002
+    },
+    {
+      "name": "rust-unmaintained-crypto-util",
+      "language": "Rust",
+      "risk_score": 70,
+      "risk_category": "Critical / Abandoned",
+      "findings_count": 2,
+      "execution_time_sec": 0.001
+    },
+    {
+      "name": "c-ancient-network-lib",
+      "language": "C",
+      "risk_score": 70,
+      "risk_category": "Critical / Abandoned",
+      "findings_count": 2,
+      "execution_time_sec": 0.001
+    },
+    {
+      "name": "cpp-dormant-math-engine",
+      "language": "C++",
+      "risk_score": 45,
+      "risk_category": "At Risk / Inactive",
+      "findings_count": 2,
+      "execution_time_sec": 0.001
+    },
+    {
+      "name": "php-legacy-rest-framework",
+      "language": "PHP",
+      "risk_score": 70,
+      "risk_category": "Critical / Abandoned",
+      "findings_count": 2,
+      "execution_time_sec": 0.001
+    }
+  ]
+}
